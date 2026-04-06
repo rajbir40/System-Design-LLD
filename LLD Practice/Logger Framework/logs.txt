@@ -1,0 +1,3 @@
+[INFO] [Sat Apr  4 17:35:42 2026] Application started
+[DEBUG] [Sat Apr  4 17:35:42 2026] Debugging mode ON
+[ERROR] [Sat Apr  4 17:35:42 2026] Something went wrong
